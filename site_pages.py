@@ -8,7 +8,7 @@ CSS='''<style>:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;bac
 CONSENT='''<script>
 (function(){
   // Google Analytics est désactivé tant que son identifiant n'est pas renseigné.
-  const GA4_ID=''; // À remplacer par l'ID G-XXXXXXXXXX propre à La Pause Caca.
+  const GA4_ID='G-ESKSNJE6YM'; // À remplacer par l'ID G-XXXXXXXXXX propre à La Pause Caca.
   const KEY='pausecaca-analytics-consent';
   const read=()=>{try{return localStorage.getItem(KEY)}catch(e){return null}};
   const write=v=>{try{localStorage.setItem(KEY,v)}catch(e){}};
