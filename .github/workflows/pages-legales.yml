@@ -1,0 +1,23 @@
+name: Prepare legal pages and SEO
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build legal pages and consent controls
+        run: python3 site_pages.py
+      - name: Propose changes for review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: copilot/legal-pages
+          title: "Add legal pages, cookie settings and SEO"
+          commit-message: "Add site information pages and cookie controls"
+          body: |
+            Adds six legal/information pages, shared navigation, consent controls, sitemap and robots.txt.
+            REVIEW BEFORE MERGING: replace placeholder legal details and verify the publisher jurisdiction, host, contact address and GA4 ID.
+            Advertising is not activated.
