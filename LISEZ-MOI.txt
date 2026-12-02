@@ -1,0 +1,14 @@
+LA PAUSE CACA - PAGES D'INFORMATION ET SEO
+
+1. Dans votre dépôt GitHub La Pause Caca, ajoutez site_pages.py à la racine (au même niveau que index.html).
+2. Ajoutez pages-legales.yml dans .github/workflows/.
+3. Dans Actions, lancez « Prepare legal pages and SEO » sur main.
+4. Ouvrez la Pull Request créée. Elle ajoute six pages, le sitemap, robots.txt, les liens du pied de page et le gestionnaire de cookies.
+5. AVANT de fusionner, renseignez dans les pages générées : [NOM OU RAISON SOCIALE], [NOM DU RESPONSABLE], [EMAIL_DE_CONTACT], etc.
+6. Vérifiez la juridiction et les obligations de l'éditeur, le nom de l'hébergeur, les droits et les durées de conservation.
+7. Le script utilise l'URL présumée https://bterrasse1985.github.io/la-pause-caca/ : changez BASE dans site_pages.py si votre adresse est différente.
+8. Pour activer Google Analytics, ajoutez votre ID GA4 dédié dans CONSENT (GA4_ID). Ne réutilisez pas celui de Tonton Bourse.
+9. Après vérification et fusion, testez toutes les pages, les liens et le choix Accepter / Refuser / Gestion des cookies.
+10. Aucune publicité n'est activée. Pour AdSense, vérifiez séparément les exigences CMP/TCF et mettez à jour la politique de confidentialité.
+
+IMPORTANT : Le script conserve les questions, le jeu, les scores et le design du index.html existant. Il ne remplace pas le jeu.
